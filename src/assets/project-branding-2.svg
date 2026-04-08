@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="0.5" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="20%" r="70%">
+      <stop offset="0" stop-color="rgba(255,255,255,0.75)"/>
+      <stop offset="1" stop-color="rgba(255,255,255,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+  <rect width="1200" height="800" rx="56" fill="url(#glow)"/>
+  <g opacity="0.35" fill="#0b0b10">
+    <path d="M140 600c120-260 260-330 360-330 140 0 220 90 310 210 60 80 150 130 200 140v80H140z"/>
+    <rect x="150" y="160" width="460" height="90" rx="24"/>
+    <rect x="150" y="270" width="340" height="62" rx="20"/>
+  </g>
+  <text x="70" y="690" font-family="Inter, system-ui, -apple-system, Segoe UI" font-size="58" fill="rgba(0,0,0,0.55)" font-weight="700">Brand Identity</text>
+</svg>
+
