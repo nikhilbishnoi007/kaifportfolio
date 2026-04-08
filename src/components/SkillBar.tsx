@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import type { Skill } from '../data/skills'
 
@@ -19,7 +18,7 @@ export function SkillBar({ skill }: SkillBarProps) {
           initial={{ width: 0 }}
           whileInView={{ width: `${skill.level}%` }}
           viewport={{ once: true, amount: 0.35 }}
-          transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 1.1 }}
         />
       </div>
     </div>

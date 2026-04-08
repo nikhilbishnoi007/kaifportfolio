@@ -1,4 +1,3 @@
-import React from 'react'
 import type { ServiceCategory } from '../data/services'
 
 type ServiceIconProps = {

@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import type { Project } from '../data/projects'
 
@@ -15,7 +14,7 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
       initial={{ opacity: 0, y: 14 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.25 }}
-      transition={{ duration: 0.5, ease: 'easeOut' }}
+      transition={{ duration: 0.5 }}
       whileHover={{ y: -6 }}
     >
       <button
@@ -32,7 +31,7 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
             decoding="async"
             className="h-56 w-full object-cover transition-transform duration-500 will-change-transform group-hover:scale-[1.05]"
             whileHover={{ scale: 1.05 }}
-            transition={{ duration: 0.55, ease: 'easeOut' }}
+            transition={{ duration: 0.55 }}
           />
 
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent opacity-100" />
@@ -41,7 +40,7 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
             className="pointer-events-none absolute inset-x-0 bottom-0 p-5"
             initial={{ opacity: 0, y: 10 }}
             whileHover={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, ease: 'easeOut' }}
+            transition={{ duration: 0.25 }}
           >
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] font-semibold text-white/90 backdrop-blur">

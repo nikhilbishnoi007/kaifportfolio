@@ -1,5 +1,3 @@
-import React from 'react'
-
 export function Footer() {
   return (
     <footer className="border-t border-white/10 bg-white/30 backdrop-blur dark:bg-slate-950/30">

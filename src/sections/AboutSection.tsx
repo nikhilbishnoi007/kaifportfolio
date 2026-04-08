@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import { Container } from '../components/Container'
 import { MotionReveal } from '../components/MotionReveal'
@@ -18,7 +17,7 @@ export function AboutSection() {
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: 0.65, ease: 'easeOut' }}
+                transition={{ duration: 0.65 }}
                 className="relative rounded-[2.5rem] border border-white/10 bg-white/5 p-6 backdrop-blur"
                 whileHover={{ rotate: -0.6, scale: 1.01 }}
               >

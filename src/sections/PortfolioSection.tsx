@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import { Container } from '../components/Container'
 import { SectionHeading } from '../components/SectionHeading'

@@ -1,10 +1,10 @@
-import React from 'react'
+import type { ReactNode } from 'react'
 
 type SocialLink = {
   id: string
   label: string
   href: string
-  icon: React.ReactNode
+  icon: ReactNode
 }
 
 function IconDribbble() {

@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import { Container } from '../components/Container'
 import { MotionReveal } from '../components/MotionReveal'
@@ -23,7 +22,7 @@ export function TestimonialsSection() {
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.25 }}
-              transition={{ duration: 0.6, ease: 'easeOut' }}
+              transition={{ duration: 0.6 }}
             >
               <p className="text-sm font-semibold text-slate-100/85">What I optimize</p>
               <ul className="mt-4 space-y-3 text-sm font-semibold text-slate-100/70">

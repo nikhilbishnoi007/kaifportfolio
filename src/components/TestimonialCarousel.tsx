@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import type { Testimonial } from '../data/testimonials'
 
@@ -42,7 +42,7 @@ export function TestimonialCarousel({ items, intervalMs = 6500 }: TestimonialCar
             initial={{ opacity: 0, y: 18, filter: 'blur(6px)' }}
             animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
             exit={{ opacity: 0, y: -10, filter: 'blur(6px)' }}
-            transition={{ duration: 0.55, ease: 'easeOut' }}
+            transition={{ duration: 0.55 }}
             className="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-[0_0_0_1px_rgba(255,255,255,0.06)_inset] backdrop-blur"
           >
             <p className="text-sm leading-relaxed text-slate-100/85 md:text-base">“{active.quote}”</p>

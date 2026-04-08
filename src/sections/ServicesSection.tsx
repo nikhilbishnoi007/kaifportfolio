@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import { Container } from '../components/Container'
 import { SectionHeading } from '../components/SectionHeading'
@@ -24,7 +23,7 @@ export function ServicesSection() {
               <motion.div
                 className="relative h-full overflow-hidden rounded-[2.5rem] border border-white/10 bg-white/5 p-6 backdrop-blur"
                 whileHover={{ y: -6 }}
-                transition={{ duration: 0.35, ease: 'easeOut' }}
+                transition={{ duration: 0.35 }}
               >
                 <div className="absolute inset-0 -z-10 opacity-0 transition-opacity duration-300 hover:opacity-100">
                   <div className="absolute inset-0 bg-gradient-to-tr from-violet-500/20 via-fuchsia-500/10 to-amber-400/10 blur-2xl" />
@@ -46,7 +45,7 @@ export function ServicesSection() {
                   className="mt-5 h-1 w-20 rounded-full bg-gradient-to-r from-violet-400 via-fuchsia-400 to-amber-300"
                   initial={{ opacity: 0.35, x: 0 }}
                   whileHover={{ opacity: 1, x: 8 }}
-                  transition={{ duration: 0.35, ease: 'easeOut' }}
+                  transition={{ duration: 0.35 }}
                 />
               </motion.div>
             </MotionReveal>

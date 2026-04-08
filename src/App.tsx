@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import { Navbar, type NavSection } from './components/Navbar'
 import { Footer } from './components/Footer'
@@ -39,7 +39,7 @@ export default function App() {
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={mounted ? { opacity: 1, y: 0 } : { opacity: 1, y: 0 }}
-            transition={{ duration: 0.65, ease: 'easeOut' }}
+            transition={{ duration: 0.65 }}
           >
             <main className="pt-2">
               <HeroSection />

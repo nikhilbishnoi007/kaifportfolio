@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ThemeToggle } from './ThemeToggle'
 
@@ -36,7 +36,7 @@ export function Navbar({ activeId, sections, onNavigate }: NavbarProps) {
     <motion.header
       initial={{ y: -12, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.55, ease: 'easeOut' }}
+      transition={{ duration: 0.55 }}
       className="sticky top-0 z-50"
     >
       <div
@@ -117,7 +117,7 @@ export function Navbar({ activeId, sections, onNavigate }: NavbarProps) {
               initial={{ height: 0, opacity: 0 }}
               animate={{ height: 'auto', opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.28, ease: 'easeOut' }}
+              transition={{ duration: 0.28 }}
               className="md:hidden"
             >
               <div className="container-safe pb-4 pt-2">

@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState, type FormEvent } from 'react'
 import { motion } from 'framer-motion'
 
 type ContactFormValues = {
@@ -16,7 +16,7 @@ export function ContactForm() {
     setValues(v => ({ ...v, [key]: next }))
   }
 
-  const onSubmit = async (e: React.FormEvent) => {
+  const onSubmit = async (e: FormEvent) => {
     e.preventDefault()
     setError(null)
 
@@ -38,7 +38,7 @@ export function ContactForm() {
       initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.25 }}
-      transition={{ duration: 0.6, ease: 'easeOut' }}
+      transition={{ duration: 0.6 }}
     >
       <div className="flex flex-col gap-2">
         <label className="text-sm font-semibold text-slate-100/90" htmlFor="name">

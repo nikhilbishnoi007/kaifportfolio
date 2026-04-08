@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import { Container } from '../components/Container'
 import { Button } from '../components/Button'
@@ -58,7 +57,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.25 }}
-              transition={{ duration: 0.65, ease: 'easeOut' }}
+              transition={{ duration: 0.65 }}
               className="absolute -inset-6 -z-10"
             >
               <div className="h-full w-full rounded-[2.5rem] bg-gradient-to-tr from-violet-500/15 via-fuchsia-500/10 to-amber-400/10 blur-2xl" />
@@ -69,7 +68,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.25 }}
-              transition={{ duration: 0.65, ease: 'easeOut' }}
+              transition={{ duration: 0.65 }}
               whileHover={{ rotate: -0.7, scale: 1.01 }}
             >
               <motion.img
@@ -81,7 +80,7 @@ export function HeroSection() {
                 initial={{ opacity: 0, scale: 0.92 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.7, ease: 'easeOut' }}
+                transition={{ duration: 0.7 }}
               />
 
               <div className="mt-6 grid gap-3 sm:grid-cols-2">

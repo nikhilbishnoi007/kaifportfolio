@@ -1,11 +1,11 @@
-import React from 'react'
+import type { ReactNode } from 'react'
 
 type ButtonVariant = 'primary' | 'secondary' | 'ghost'
 
 type ButtonProps = {
   variant?: ButtonVariant
   className?: string
-  children: React.ReactNode
+  children: ReactNode
   href?: string
   onClick?: () => void
   type?: 'button' | 'submit' | 'reset'

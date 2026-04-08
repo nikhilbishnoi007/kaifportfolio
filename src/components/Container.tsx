@@ -1,8 +1,8 @@
-import React from 'react'
+import type { ReactNode } from 'react'
 
 type ContainerProps = {
   className?: string
-  children: React.ReactNode
+  children: ReactNode
 }
 
 export function Container({ className, children }: ContainerProps) {
